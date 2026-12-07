@@ -1640,17 +1640,7 @@ function showSingleTeamStats(teamName) {
                         }).join('');
                     }
                     
-                    // Résultat
-                    let matchScoreA = 0, matchScoreX = 0;
-                    if (r.sets && Array.isArray(r.sets)) {
-                        r.sets.forEach(s => {
-                            const scoreA = s.equipe_a || s.score_a || 0;
-                            const scoreX = s.equipe_x || s.score_x || 0;
-                            if (scoreA > scoreX) matchScoreA++;
-                            else if (scoreX > scoreA) matchScoreX++;
-                        });
-                    }
-                    const result = `${matchScoreA}-${matchScoreX}`;
+                    const result = getRencontreSetScoreLabel(r);
                     
                     // Classe de victoire
                     let victoryClass = '';
@@ -2884,6 +2874,29 @@ function createSetDistributionChart(journeeId, matches) {
     });
 }
 
+function getRencontreSetScoreLabel(rencontre) {
+    if (rencontre.forfait === 'X') return '3-0 (forfait)';
+    if (rencontre.forfait === 'A') return '0-3 (forfait)';
+
+    let setsWonA = 0;
+    let setsWonX = 0;
+    if (Array.isArray(rencontre.sets)) {
+        for (const set of rencontre.sets) {
+            const scoreA = set.equipe_a || set.score_a || 0;
+            const scoreX = set.equipe_x || set.score_x || 0;
+            if (scoreA > scoreX) setsWonA++;
+            else if (scoreX > scoreA) setsWonX++;
+        }
+    }
+    return `${setsWonA}-${setsWonX}`;
+}
+
+function formatTeamRankingTotal(players) {
+    if (players.some(player => !Number.isFinite(player.points))) return 'Total indisponible';
+    const total = players.reduce((sum, player) => sum + player.points, 0);
+    return `${total.toLocaleString('fr-FR')} pts`;
+}
+
 function showMatchDetail(journeeId, matchIndex) {
     const match = allData[journeeId][matchIndex];
     const modal = document.getElementById('matchModal');
@@ -2954,21 +2967,7 @@ function showMatchDetail(journeeId, matchIndex) {
         
         const isAbandon = (joueurAName && joueurAName.includes('(A)')) || (joueurXName && joueurXName.includes('(A)'));
         
-        // Calculer le score en sets (nombre de sets gagnés par chaque joueur)
-        let setsWonA = 0;
-        let setsWonX = 0;
-        
-        // Vérifier si les sets existent (certains matchs n'ont pas de détails de sets)
-        if (r.sets && Array.isArray(r.sets)) {
-            r.sets.forEach(s => {
-                const scoreA = s.equipe_a || s.score_a || 0;
-                const scoreX = s.equipe_x || s.score_x || 0;
-                if (scoreA > scoreX) setsWonA++;
-                else if (scoreX > scoreA) setsWonX++;
-            });
-        }
-        
-        const result = isAbandon ? '(A)' : (r.sets ? `${setsWonA}-${setsWonX}` : 'N/A');
+        const result = isAbandon ? '(A)' : (r.forfait || r.sets ? getRencontreSetScoreLabel(r) : 'N/A');
         
         // Score pour déterminer la victoire (1-0 ou 0-1)
         const matchScoreA = r.score_a !== undefined ? r.score_a : (r.score_match ? parseInt(r.score_match.split('-')[0]) : 0);
@@ -3022,11 +3021,11 @@ function showMatchDetail(journeeId, matchIndex) {
     modalBody.innerHTML = `
         <div class="teams-section">
             <div class="team-panel">
-                <h3>${escapeHtml(equipeA.nom) || 'Équipe A'}</h3>
+                <h3>${escapeHtml(equipeA.nom) || 'Équipe A'} <span class="team-ranking-total">${formatTeamRankingTotal(equipeA.joueurs)}</span></h3>
                 <ul class="player-list">${playersA}</ul>
             </div>
             <div class="team-panel">
-                <h3>${escapeHtml(equipeX.nom) || 'Équipe X'}</h3>
+                <h3>${escapeHtml(equipeX.nom) || 'Équipe X'} <span class="team-ranking-total">${formatTeamRankingTotal(equipeX.joueurs)}</span></h3>
                 <ul class="player-list">${playersX}</ul>
             </div>
         </div>
@@ -3656,22 +3655,27 @@ function showPlayerDetail(playerName, playerLicence = '', forceAll = false) {
                     // Calculer le score en sets
                     let scoreA = 0;
                     let scoreX = 0;
+                    const playerOnSideA = isDouble ? isPlayerInTeamA : isPlayerA;
+                    const setScores = [];
                     if (partie.sets && Array.isArray(partie.sets)) {
                         partie.sets.forEach(set => {
                             if (set.gagnant === 'A') scoreA++;
                             else if (set.gagnant === 'X') scoreX++;
+
+                            const pointsA = set.equipe_a ?? set.score_a;
+                            const pointsX = set.equipe_x ?? set.score_x;
+                            if (Number.isFinite(pointsA) && Number.isFinite(pointsX)) {
+                                setScores.push(playerOnSideA ? `${pointsA}-${pointsX}` : `${pointsX}-${pointsA}`);
+                            }
                         });
                     }
                     
-                    const won = isDouble 
-                        ? (isPlayerInTeamA && scoreA > scoreX) || (!isPlayerInTeamA && scoreX > scoreA)
-                        : (isPlayerA && scoreA > scoreX) || (!isPlayerA && scoreX > scoreA);
-                    const playerScore = isDouble 
-                        ? (isPlayerInTeamA ? scoreA : scoreX)
-                        : (isPlayerA ? scoreA : scoreX);
-                    const advScore = isDouble 
-                        ? (isPlayerInTeamA ? scoreX : scoreA)
-                        : (isPlayerA ? scoreX : scoreA);
+                    const playerScore = playerOnSideA ? scoreA : scoreX;
+                    const advScore = playerOnSideA ? scoreX : scoreA;
+                    const won = playerScore > advScore;
+                    const scoreTooltip = !partie.forfait && setScores.length
+                        ? ` title="Score en sets : ${playerScore}-${advScore} | Points par set : ${setScores.join(', ')}"`
+                        : '';
                     
                     // Couleur de fond différente pour les doubles
                     const bgColor = isDouble 
@@ -3682,7 +3686,7 @@ function showPlayerDetail(playerName, playerLicence = '', forceAll = false) {
                         : (won ? '#28a745' : '#dc3545'); // Vert / Rouge pour simples
                     
                     html += `
-                        <div class="player-history-row" data-type="${isDouble ? 'double' : 'simple'}" data-outcome="${won ? 'win' : 'loss'}" style="display: flex; justify-content: space-between; align-items: center; padding: 8px 12px; background: ${bgColor}; border-radius: 5px; border-left: 3px solid ${borderColor};">
+                        <div class="player-history-row"${scoreTooltip} data-type="${isDouble ? 'double' : 'simple'}" data-outcome="${won ? 'win' : 'loss'}" style="display: flex; justify-content: space-between; align-items: center; padding: 8px 12px; background: ${bgColor}; border-radius: 5px; border-left: 3px solid ${borderColor};">
                             <div style="display: flex; align-items: center; gap: 10px;">
                                 <span style="font-size: 18px;">${won ? '✓' : '✗'}</span>
                                 <div>

@@ -1,0 +1,7723 @@
+[
+  {
+    "division": "R3",
+    "equipe_ttsh": "TTSH01",
+    "equipes": {
+      "equipe_a": {
+        "joueurs": [
+          {
+            "lettre": "A",
+            "licence": "9532939",
+            "nom": "MENEUX",
+            "points": 1194,
+            "prenom": "Damien"
+          },
+          {
+            "lettre": "B",
+            "licence": "4929714",
+            "nom": "GUYON",
+            "points": 1348,
+            "prenom": "Soren"
+          },
+          {
+            "lettre": "C",
+            "licence": "4456613",
+            "nom": "BLUTEAU",
+            "points": 1487,
+            "prenom": "Quentin"
+          },
+          {
+            "lettre": "D",
+            "licence": "448598",
+            "nom": "GUERET",
+            "points": 1461,
+            "prenom": "John"
+          }
+        ],
+        "nom": "ST HERBLAIN T.T"
+      },
+      "equipe_x": {
+        "joueurs": [
+          {
+            "lettre": "W",
+            "licence": "4931944",
+            "nom": "CORBET",
+            "points": 994,
+            "prenom": "Bastien"
+          },
+          {
+            "lettre": "X",
+            "licence": "4931945",
+            "nom": "CORBET",
+            "points": 1425,
+            "prenom": "Antoine"
+          },
+          {
+            "lettre": "Y",
+            "licence": "4932959",
+            "nom": "LEFORT",
+            "points": 1177,
+            "prenom": "Anthony"
+          },
+          {
+            "lettre": "Z",
+            "licence": "4940047",
+            "nom": "GUIGUEN",
+            "points": 852,
+            "prenom": "Basile"
+          }
+        ],
+        "nom": "ST GERMAIN S MOINE"
+      }
+    },
+    "expected_matches": 14,
+    "poule": "R3_1 Poule 8",
+    "rencontres": [
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "MENEUX",
+          "prenom": "Damien"
+        },
+        "joueur_x": {
+          "lettre": "W",
+          "nom": "CORBET",
+          "prenom": "Bastien"
+        },
+        "numero": 1,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 5,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "GUYON",
+          "prenom": "Soren"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "CORBET",
+          "prenom": "Antoine"
+        },
+        "numero": 2,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 5,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "BLUTEAU",
+          "prenom": "Quentin"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "LEFORT",
+          "prenom": "Anthony"
+        },
+        "numero": 3,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 3,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 4,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "D",
+          "nom": "GUERET",
+          "prenom": "John"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "GUIGUEN",
+          "prenom": "Basile"
+        },
+        "numero": 4,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 3,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "MENEUX",
+          "prenom": "Damien"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "CORBET",
+          "prenom": "Antoine"
+        },
+        "numero": 5,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 1,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 12,
+            "equipe_x": 10,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "GUYON",
+          "prenom": "Soren"
+        },
+        "joueur_x": {
+          "lettre": "W",
+          "nom": "CORBET",
+          "prenom": "Bastien"
+        },
+        "numero": 6,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 2,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 5,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "D",
+          "nom": "GUERET",
+          "prenom": "John"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "LEFORT",
+          "prenom": "Anthony"
+        },
+        "numero": 7,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 4,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 12,
+            "equipe_x": 10,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "BLUTEAU",
+          "prenom": "Quentin"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "GUIGUEN",
+          "prenom": "Basile"
+        },
+        "numero": 8,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 4,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "joueur2": {
+            "nom": "GUYON",
+            "prenom": "Soren"
+          },
+          "lettre": "A/B",
+          "nom": "MENEUX",
+          "prenom": "Damien"
+        },
+        "joueur_x": {
+          "joueur2": {
+            "nom": "CORBET",
+            "prenom": "Antoine"
+          },
+          "lettre": "W/X",
+          "nom": "CORBET",
+          "prenom": "Bastien"
+        },
+        "numero": 9,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 3,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          }
+        ],
+        "type": "double",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "joueur2": {
+            "nom": "GUERET",
+            "prenom": "John"
+          },
+          "lettre": "C/D",
+          "nom": "BLUTEAU",
+          "prenom": "Quentin"
+        },
+        "joueur_x": {
+          "joueur2": {
+            "nom": "GUIGUEN",
+            "prenom": "Basile"
+          },
+          "lettre": "Y/Z",
+          "nom": "LEFORT",
+          "prenom": "Anthony"
+        },
+        "numero": 10,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 5,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 3,
+            "gagnant": "A"
+          }
+        ],
+        "type": "double",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "MENEUX",
+          "prenom": "Damien"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "LEFORT",
+          "prenom": "Anthony"
+        },
+        "numero": 11,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 3,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "BLUTEAU",
+          "prenom": "Quentin"
+        },
+        "joueur_x": {
+          "lettre": "W",
+          "nom": "CORBET",
+          "prenom": "Bastien"
+        },
+        "numero": 12,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 1,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 15,
+            "equipe_x": 13,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 4,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "D",
+          "nom": "GUERET",
+          "prenom": "John"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "CORBET",
+          "prenom": "Antoine"
+        },
+        "numero": 13,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "GUYON",
+          "prenom": "Soren"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "GUIGUEN",
+          "prenom": "Basile"
+        },
+        "numero": 14,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 3,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 1,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      }
+    ],
+    "resultat_global": {
+      "equipe_a": 14,
+      "equipe_x": 0,
+      "vainqueur": "A"
+    }
+  },
+  {
+    "division": "D44 D3 SENIORS Mixte",
+    "equipe_ttsh": "TTSH10",
+    "equipes": {
+      "equipe_a": {
+        "joueurs": [
+          {
+            "lettre": "A",
+            "licence": "4445748",
+            "nom": "CHEREAU",
+            "points": 664,
+            "prenom": "Maxime"
+          },
+          {
+            "lettre": "B",
+            "licence": "9139282",
+            "nom": "DEYDIER",
+            "points": 609,
+            "prenom": "Maxime"
+          },
+          {
+            "lettre": "C",
+            "licence": "4466874",
+            "nom": "BARRETEAU",
+            "points": 626,
+            "prenom": "Hugo"
+          },
+          {
+            "lettre": "D",
+            "licence": "4466544",
+            "nom": "BOSSAVIT",
+            "points": 574,
+            "prenom": "Léo"
+          },
+          {
+            "lettre": "E",
+            "licence": "4420119",
+            "nom": "MOREAU",
+            "points": 530,
+            "prenom": "Pascal"
+          },
+          {
+            "lettre": "F",
+            "licence": "9311407",
+            "nom": "PARES",
+            "points": 601,
+            "prenom": "Fabrice"
+          }
+        ],
+        "nom": "ST HERBLAIN T.T"
+      },
+      "equipe_x": {
+        "joueurs": [
+          {
+            "lettre": "X",
+            "licence": "4465591",
+            "nom": "ERAUD",
+            "points": 671,
+            "prenom": "Leo"
+          },
+          {
+            "lettre": "Y",
+            "licence": "4472787",
+            "nom": "TINNES",
+            "points": 706,
+            "prenom": "Mickaël"
+          },
+          {
+            "lettre": "Z",
+            "licence": "4415199",
+            "nom": "MACE",
+            "points": 783,
+            "prenom": "Damien"
+          },
+          {
+            "lettre": "R",
+            "licence": "4451352",
+            "nom": "FILLION",
+            "points": 500,
+            "prenom": "Antoine"
+          },
+          {
+            "lettre": "S",
+            "licence": "4467626",
+            "nom": "LE MARER",
+            "points": 513,
+            "prenom": "Paco"
+          }
+        ],
+        "nom": "BLAIN TTC"
+      }
+    },
+    "expected_matches": 20,
+    "poule": "P1MD3 Poule 4",
+    "rencontres": [
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "CHEREAU",
+          "prenom": "Maxime"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "ERAUD",
+          "prenom": "Leo"
+        },
+        "numero": 1,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "D",
+          "nom": "BOSSAVIT",
+          "prenom": "Léo"
+        },
+        "joueur_x": {
+          "lettre": "R",
+          "nom": "FILLION",
+          "prenom": "Antoine"
+        },
+        "numero": 2,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 4,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 5,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "DEYDIER",
+          "prenom": "Maxime"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "TINNES",
+          "prenom": "Mickaël"
+        },
+        "numero": 3,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 13,
+            "equipe_x": 11,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "E",
+          "nom": "MOREAU",
+          "prenom": "Pascal"
+        },
+        "joueur_x": {
+          "lettre": "S",
+          "nom": "LE MARER",
+          "prenom": "Paco"
+        },
+        "numero": 4,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 5,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 15,
+            "equipe_x": 13,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "BARRETEAU",
+          "prenom": "Hugo"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "MACE",
+          "prenom": "Damien"
+        },
+        "numero": 5,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 13,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 12,
+            "equipe_x": 10,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 10,
+            "equipe_x": 12,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 2,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "forfait": "X",
+        "joueur_a": {
+          "lettre": "F",
+          "nom": "PARES",
+          "prenom": "Fabrice"
+        },
+        "joueur_x": {
+          "lettre": "T",
+          "nom": "Absent",
+          "prenom": ""
+        },
+        "numero": 6,
+        "score_match": "1-0",
+        "sets": [],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "DEYDIER",
+          "prenom": "Maxime"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "ERAUD",
+          "prenom": "Leo"
+        },
+        "numero": 7,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "joueur2": {
+            "nom": "PARES",
+            "prenom": "Fabrice"
+          },
+          "lettre": "D/F",
+          "nom": "BOSSAVIT",
+          "prenom": "Léo"
+        },
+        "joueur_x": {
+          "joueur2": {
+            "nom": "LE MARER",
+            "prenom": "Paco"
+          },
+          "lettre": "R/S",
+          "nom": "FILLION",
+          "prenom": "Antoine"
+        },
+        "numero": 8,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          }
+        ],
+        "type": "double",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "CHEREAU",
+          "prenom": "Maxime"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "MACE",
+          "prenom": "Damien"
+        },
+        "numero": 9,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 13,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 13,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "E",
+          "nom": "MOREAU",
+          "prenom": "Pascal"
+        },
+        "joueur_x": {
+          "lettre": "R",
+          "nom": "FILLION",
+          "prenom": "Antoine"
+        },
+        "numero": 10,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 10,
+            "equipe_x": 12,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "BARRETEAU",
+          "prenom": "Hugo"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "TINNES",
+          "prenom": "Mickaël"
+        },
+        "numero": 11,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 10,
+            "equipe_x": 12,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 13,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "forfait": "X",
+        "joueur_a": {
+          "lettre": "D",
+          "nom": "BOSSAVIT",
+          "prenom": "Léo"
+        },
+        "joueur_x": {
+          "lettre": "T",
+          "nom": "Absent",
+          "prenom": ""
+        },
+        "numero": 12,
+        "score_match": "1-0",
+        "sets": [],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "joueur2": {
+            "nom": "BARRETEAU",
+            "prenom": "Hugo"
+          },
+          "lettre": "A/C",
+          "nom": "CHEREAU",
+          "prenom": "Maxime"
+        },
+        "joueur_x": {
+          "joueur2": {
+            "nom": "ERAUD",
+            "prenom": "Leo"
+          },
+          "lettre": "Y/X",
+          "nom": "TINNES",
+          "prenom": "Mickaël"
+        },
+        "numero": 13,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 13,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 3,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "double",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "F",
+          "nom": "PARES",
+          "prenom": "Fabrice"
+        },
+        "joueur_x": {
+          "lettre": "S",
+          "nom": "LE MARER",
+          "prenom": "Paco"
+        },
+        "numero": 14,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 1,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 2,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "DEYDIER",
+          "prenom": "Maxime"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "MACE",
+          "prenom": "Damien"
+        },
+        "numero": 15,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "forfait": "X",
+        "joueur_a": {
+          "lettre": "E",
+          "nom": "MOREAU",
+          "prenom": "Pascal"
+        },
+        "joueur_x": {
+          "lettre": "T",
+          "nom": "Absent",
+          "prenom": ""
+        },
+        "numero": 16,
+        "score_match": "1-0",
+        "sets": [],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "BARRETEAU",
+          "prenom": "Hugo"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "ERAUD",
+          "prenom": "Leo"
+        },
+        "numero": 17,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "F",
+          "nom": "PARES",
+          "prenom": "Fabrice"
+        },
+        "joueur_x": {
+          "lettre": "R",
+          "nom": "FILLION",
+          "prenom": "Antoine"
+        },
+        "numero": 18,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 4,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 12,
+            "equipe_x": 14,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "CHEREAU",
+          "prenom": "Maxime"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "TINNES",
+          "prenom": "Mickaël"
+        },
+        "numero": 19,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "D",
+          "nom": "BOSSAVIT",
+          "prenom": "Léo"
+        },
+        "joueur_x": {
+          "lettre": "S",
+          "nom": "LE MARER",
+          "prenom": "Paco"
+        },
+        "numero": 20,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 4,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 12,
+            "equipe_x": 10,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      }
+    ],
+    "resultat_global": {
+      "equipe_a": 10,
+      "equipe_x": 10,
+      "vainqueur": "N"
+    }
+  },
+  {
+    "division": "D44 D4 SENIORS Mixte",
+    "equipe_ttsh": "TTSH11",
+    "equipes": {
+      "equipe_a": {
+        "joueurs": [
+          {
+            "lettre": "A",
+            "licence": "4446392",
+            "nom": "MOKRANI",
+            "points": 500,
+            "prenom": "Mouloud"
+          },
+          {
+            "lettre": "B",
+            "licence": "9A1452",
+            "nom": "CASSIN",
+            "points": 500,
+            "prenom": "Adrien"
+          },
+          {
+            "lettre": "C",
+            "licence": "4456917",
+            "nom": "MADIOT",
+            "points": 500,
+            "prenom": "Francois-Regis"
+          }
+        ],
+        "nom": "ST HERBLAIN T.T"
+      },
+      "equipe_x": {
+        "joueurs": [
+          {
+            "lettre": "X",
+            "licence": "4461698",
+            "nom": "BLED",
+            "points": 541,
+            "prenom": "Hugo"
+          },
+          {
+            "lettre": "Y",
+            "licence": "4422611",
+            "nom": "POUSSIN",
+            "points": 616,
+            "prenom": "Didier"
+          },
+          {
+            "lettre": "Z",
+            "licence": "4460587",
+            "nom": "DENIS",
+            "points": 523,
+            "prenom": "Nolan"
+          }
+        ],
+        "nom": "A.S.H."
+      }
+    },
+    "expected_matches": 10,
+    "poule": "P1MD4 Poule 3",
+    "rencontres": [
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "MOKRANI",
+          "prenom": "Mouloud"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "BLED",
+          "prenom": "Hugo"
+        },
+        "numero": 1,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 12,
+            "equipe_x": 10,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "CASSIN",
+          "prenom": "Adrien"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "POUSSIN",
+          "prenom": "Didier"
+        },
+        "numero": 2,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 3,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 10,
+            "equipe_x": 12,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "MADIOT",
+          "prenom": "Francois-Regis"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "DENIS",
+          "prenom": "Nolan"
+        },
+        "numero": 3,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "CASSIN",
+          "prenom": "Adrien"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "BLED",
+          "prenom": "Hugo"
+        },
+        "numero": 4,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "joueur2": {
+            "nom": "CASSIN",
+            "prenom": "Adrien"
+          },
+          "lettre": "A/B",
+          "nom": "MOKRANI",
+          "prenom": "Mouloud"
+        },
+        "joueur_x": {
+          "joueur2": {
+            "nom": "DENIS",
+            "prenom": "Nolan"
+          },
+          "lettre": "X/Z",
+          "nom": "BLED",
+          "prenom": "Hugo"
+        },
+        "numero": 5,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 2,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "double",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "MOKRANI",
+          "prenom": "Mouloud"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "DENIS",
+          "prenom": "Nolan"
+        },
+        "numero": 6,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "MADIOT",
+          "prenom": "Francois-Regis"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "POUSSIN",
+          "prenom": "Didier"
+        },
+        "numero": 7,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "CASSIN",
+          "prenom": "Adrien"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "DENIS",
+          "prenom": "Nolan"
+        },
+        "numero": 8,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "MADIOT",
+          "prenom": "Francois-Regis"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "BLED",
+          "prenom": "Hugo"
+        },
+        "numero": 9,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "MOKRANI",
+          "prenom": "Mouloud"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "POUSSIN",
+          "prenom": "Didier"
+        },
+        "numero": 10,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      }
+    ],
+    "resultat_global": {
+      "equipe_a": 0,
+      "equipe_x": 10,
+      "vainqueur": "X"
+    }
+  },
+  {
+    "division": "R3",
+    "equipe_ttsh": "TTSH02",
+    "equipes": {
+      "equipe_a": {
+        "joueurs": [
+          {
+            "lettre": "A",
+            "licence": "8524585",
+            "nom": "SALLÉ",
+            "points": 1391,
+            "prenom": "Valentin"
+          },
+          {
+            "lettre": "B",
+            "licence": "4930744",
+            "nom": "PERRIDY",
+            "points": 1485,
+            "prenom": "Thibault"
+          },
+          {
+            "lettre": "C",
+            "licence": "4428770",
+            "nom": "PILARD",
+            "points": 1445,
+            "prenom": "Jonathan"
+          },
+          {
+            "lettre": "D",
+            "licence": "3518561",
+            "nom": "DELAUNAY",
+            "points": 1341,
+            "prenom": "Florian"
+          }
+        ],
+        "nom": "ST HERBLAIN T.T"
+      },
+      "equipe_x": {
+        "joueurs": [
+          {
+            "lettre": "W",
+            "licence": "4417668",
+            "nom": "POULAIN",
+            "points": 1713,
+            "prenom": "Paul Marie"
+          },
+          {
+            "lettre": "X",
+            "licence": "8524035",
+            "nom": "BOISDRON",
+            "points": 1249,
+            "prenom": "Benjamin"
+          },
+          {
+            "lettre": "Y",
+            "licence": "4425201",
+            "nom": "CREAC",
+            "points": 1423,
+            "prenom": "H Jean-Yves"
+          },
+          {
+            "lettre": "Z",
+            "licence": "7852298",
+            "nom": "GRELET",
+            "points": 1384,
+            "prenom": "Nicolas"
+          }
+        ],
+        "nom": "PALLET (LE)"
+      }
+    },
+    "expected_matches": 14,
+    "poule": "R3_1 Poule 10",
+    "rencontres": [
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "SALLÉ",
+          "prenom": "Valentin"
+        },
+        "joueur_x": {
+          "lettre": "W",
+          "nom": "POULAIN",
+          "prenom": "Paul Marie"
+        },
+        "numero": 1,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "PERRIDY",
+          "prenom": "Thibault"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "BOISDRON",
+          "prenom": "Benjamin"
+        },
+        "numero": 2,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 3,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "PILARD",
+          "prenom": "Jonathan"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "CREAC H",
+          "prenom": "Jean-Yves"
+        },
+        "numero": 3,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 3,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "D",
+          "nom": "DELAUNAY",
+          "prenom": "Florian"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "GRELET",
+          "prenom": "Nicolas"
+        },
+        "numero": 4,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "SALLÉ",
+          "prenom": "Valentin"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "BOISDRON",
+          "prenom": "Benjamin"
+        },
+        "numero": 5,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 13,
+            "equipe_x": 11,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "PERRIDY",
+          "prenom": "Thibault"
+        },
+        "joueur_x": {
+          "lettre": "W",
+          "nom": "POULAIN",
+          "prenom": "Paul Marie"
+        },
+        "numero": 6,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 16,
+            "equipe_x": 14,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 3,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 3,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "D",
+          "nom": "DELAUNAY",
+          "prenom": "Florian"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "CREAC H",
+          "prenom": "Jean-Yves"
+        },
+        "numero": 7,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "PILARD",
+          "prenom": "Jonathan"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "GRELET",
+          "prenom": "Nicolas"
+        },
+        "numero": 8,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 13,
+            "equipe_x": 11,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 12,
+            "equipe_x": 14,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "joueur2": {
+            "nom": "PILARD",
+            "prenom": "Jonathan"
+          },
+          "lettre": "B/C",
+          "nom": "PERRIDY",
+          "prenom": "Thibault"
+        },
+        "joueur_x": {
+          "joueur2": {
+            "nom": "CREAC H",
+            "prenom": "Jean-Yves"
+          },
+          "lettre": "W/Y",
+          "nom": "POULAIN",
+          "prenom": "Paul Marie"
+        },
+        "numero": 9,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 16,
+            "equipe_x": 14,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "double",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "joueur2": {
+            "nom": "DELAUNAY",
+            "prenom": "Florian"
+          },
+          "lettre": "A/D",
+          "nom": "SALLÉ",
+          "prenom": "Valentin"
+        },
+        "joueur_x": {
+          "joueur2": {
+            "nom": "GRELET",
+            "prenom": "Nicolas"
+          },
+          "lettre": "X/Z",
+          "nom": "BOISDRON",
+          "prenom": "Benjamin"
+        },
+        "numero": 10,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 12,
+            "equipe_x": 10,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 5,
+            "gagnant": "A"
+          }
+        ],
+        "type": "double",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "SALLÉ",
+          "prenom": "Valentin"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "CREAC H",
+          "prenom": "Jean-Yves"
+        },
+        "numero": 11,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 13,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 10,
+            "equipe_x": 12,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "PILARD",
+          "prenom": "Jonathan"
+        },
+        "joueur_x": {
+          "lettre": "W",
+          "nom": "POULAIN",
+          "prenom": "Paul Marie"
+        },
+        "numero": 12,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 3,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "D",
+          "nom": "DELAUNAY",
+          "prenom": "Florian"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "BOISDRON",
+          "prenom": "Benjamin"
+        },
+        "numero": 13,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 5,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 3,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 2,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "PERRIDY",
+          "prenom": "Thibault"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "GRELET",
+          "prenom": "Nicolas"
+        },
+        "numero": 14,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 5,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      }
+    ],
+    "resultat_global": {
+      "equipe_a": 6,
+      "equipe_x": 8,
+      "vainqueur": "X"
+    }
+  },
+  {
+    "division": "D44 PR SENIORS Mixte",
+    "equipe_ttsh": "TTSH03",
+    "equipes": {
+      "equipe_a": {
+        "joueurs": [
+          {
+            "lettre": "A",
+            "licence": "4467116",
+            "nom": "ROCHE",
+            "points": 626,
+            "prenom": "Baptiste"
+          },
+          {
+            "lettre": "B",
+            "licence": "4442485",
+            "nom": "BELLICHA",
+            "points": 1247,
+            "prenom": "Tanguy"
+          },
+          {
+            "lettre": "C",
+            "licence": "441136",
+            "nom": "BOURIGAULT",
+            "points": 1035,
+            "prenom": "Dominique"
+          },
+          {
+            "lettre": "D",
+            "licence": "7228713",
+            "nom": "PETIOT",
+            "points": 507,
+            "prenom": "Léo"
+          },
+          {
+            "lettre": "E",
+            "licence": "4431720",
+            "nom": "FUMERON",
+            "points": 978,
+            "prenom": "Pierre"
+          },
+          {
+            "lettre": "F",
+            "licence": "4449832",
+            "nom": "LONGEPE",
+            "points": 650,
+            "prenom": "Patrick"
+          }
+        ],
+        "nom": "GOULAINE OMNIS"
+      },
+      "equipe_x": {
+        "joueurs": [
+          {
+            "lettre": "X",
+            "licence": "4442192",
+            "nom": "AUDIGER",
+            "points": 1159,
+            "prenom": "Arthur"
+          },
+          {
+            "lettre": "Y",
+            "licence": "4447694",
+            "nom": "LOC",
+            "points": 1150,
+            "prenom": "Enzo"
+          },
+          {
+            "lettre": "Z",
+            "licence": "4442554",
+            "nom": "TIFRA",
+            "points": 1076,
+            "prenom": "Selyan"
+          },
+          {
+            "lettre": "R",
+            "licence": "7915702",
+            "nom": "DAGUTS",
+            "points": 927,
+            "prenom": "Florian"
+          },
+          {
+            "lettre": "S",
+            "licence": "4444052",
+            "nom": "ROUAUD",
+            "points": 1130,
+            "prenom": "Nicolas"
+          },
+          {
+            "lettre": "T",
+            "licence": "4457737",
+            "nom": "NEGRE",
+            "points": 1095,
+            "prenom": "Manoah"
+          }
+        ],
+        "nom": "ST HERBLAIN T.T"
+      }
+    },
+    "expected_matches": 20,
+    "poule": "PR Poule 2",
+    "rencontres": [
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "ROCHE",
+          "prenom": "Baptiste"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "AUDIGER",
+          "prenom": "Arthur"
+        },
+        "numero": 1,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "D",
+          "nom": "PETIOT",
+          "prenom": "Léo"
+        },
+        "joueur_x": {
+          "lettre": "R",
+          "nom": "DAGUTS",
+          "prenom": "Florian"
+        },
+        "numero": 2,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 3,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 2,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "BELLICHA",
+          "prenom": "Tanguy"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "LOC",
+          "prenom": "Enzo"
+        },
+        "numero": 3,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "E",
+          "nom": "FUMERON",
+          "prenom": "Pierre"
+        },
+        "joueur_x": {
+          "lettre": "S",
+          "nom": "ROUAUD",
+          "prenom": "Nicolas"
+        },
+        "numero": 4,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 2,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 13,
+            "equipe_x": 11,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "BOURIGAULT",
+          "prenom": "Dominique"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "TIFRA",
+          "prenom": "Selyan"
+        },
+        "numero": 5,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 5,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "F",
+          "nom": "LONGEPE",
+          "prenom": "Patrick"
+        },
+        "joueur_x": {
+          "lettre": "T",
+          "nom": "NEGRE",
+          "prenom": "Manoah"
+        },
+        "numero": 6,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "BELLICHA",
+          "prenom": "Tanguy"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "AUDIGER",
+          "prenom": "Arthur"
+        },
+        "numero": 7,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 4,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 2,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 12,
+            "equipe_x": 10,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "joueur2": {
+            "nom": "LONGEPE",
+            "prenom": "Patrick"
+          },
+          "lettre": "E/F",
+          "nom": "FUMERON",
+          "prenom": "Pierre"
+        },
+        "joueur_x": {
+          "joueur2": {
+            "nom": "DAGUTS",
+            "prenom": "Florian"
+          },
+          "lettre": "S/R",
+          "nom": "ROUAUD",
+          "prenom": "Nicolas"
+        },
+        "numero": 8,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 10,
+            "equipe_x": 12,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "double",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "ROCHE",
+          "prenom": "Baptiste"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "TIFRA",
+          "prenom": "Selyan"
+        },
+        "numero": 9,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 5,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 13,
+            "equipe_x": 11,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "E",
+          "nom": "FUMERON",
+          "prenom": "Pierre"
+        },
+        "joueur_x": {
+          "lettre": "R",
+          "nom": "DAGUTS",
+          "prenom": "Florian"
+        },
+        "numero": 10,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 2,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "BOURIGAULT",
+          "prenom": "Dominique"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "LOC",
+          "prenom": "Enzo"
+        },
+        "numero": 11,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 2,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "D",
+          "nom": "PETIOT",
+          "prenom": "Léo"
+        },
+        "joueur_x": {
+          "lettre": "T",
+          "nom": "NEGRE",
+          "prenom": "Manoah"
+        },
+        "numero": 12,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 3,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 2,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 3,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "joueur2": {
+            "nom": "BELLICHA",
+            "prenom": "Tanguy"
+          },
+          "lettre": "A/B",
+          "nom": "ROCHE",
+          "prenom": "Baptiste"
+        },
+        "joueur_x": {
+          "joueur2": {
+            "nom": "LOC",
+            "prenom": "Enzo"
+          },
+          "lettre": "X/Y",
+          "nom": "AUDIGER",
+          "prenom": "Arthur"
+        },
+        "numero": 13,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 12,
+            "equipe_x": 10,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "double",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "F",
+          "nom": "LONGEPE",
+          "prenom": "Patrick"
+        },
+        "joueur_x": {
+          "lettre": "S",
+          "nom": "ROUAUD",
+          "prenom": "Nicolas"
+        },
+        "numero": 14,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "BELLICHA",
+          "prenom": "Tanguy"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "TIFRA",
+          "prenom": "Selyan"
+        },
+        "numero": 15,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 5,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "E",
+          "nom": "FUMERON",
+          "prenom": "Pierre"
+        },
+        "joueur_x": {
+          "lettre": "T",
+          "nom": "NEGRE",
+          "prenom": "Manoah"
+        },
+        "numero": 16,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 10,
+            "equipe_x": 12,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 3,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "BOURIGAULT",
+          "prenom": "Dominique"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "AUDIGER",
+          "prenom": "Arthur"
+        },
+        "numero": 17,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 10,
+            "equipe_x": 12,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "F",
+          "nom": "LONGEPE",
+          "prenom": "Patrick"
+        },
+        "joueur_x": {
+          "lettre": "R",
+          "nom": "DAGUTS",
+          "prenom": "Florian"
+        },
+        "numero": 18,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 12,
+            "equipe_x": 10,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "ROCHE",
+          "prenom": "Baptiste"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "LOC",
+          "prenom": "Enzo"
+        },
+        "numero": 19,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 3,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "D",
+          "nom": "PETIOT",
+          "prenom": "Léo"
+        },
+        "joueur_x": {
+          "lettre": "S",
+          "nom": "ROUAUD",
+          "prenom": "Nicolas"
+        },
+        "numero": 20,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 2,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 0,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 1,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      }
+    ],
+    "resultat_global": {
+      "equipe_a": 4,
+      "equipe_x": 16,
+      "vainqueur": "X"
+    }
+  },
+  {
+    "division": "D44 PR SENIORS Mixte",
+    "equipe_ttsh": "TTSH04",
+    "equipes": {
+      "equipe_a": {
+        "joueurs": [
+          {
+            "lettre": "A",
+            "licence": "4918254",
+            "nom": "GALLARD",
+            "points": 1352,
+            "prenom": "Samuel"
+          },
+          {
+            "lettre": "B",
+            "licence": "4449005",
+            "nom": "HY",
+            "points": 1123,
+            "prenom": "Mateo"
+          },
+          {
+            "lettre": "C",
+            "licence": "4455522",
+            "nom": "GABORIEAU",
+            "points": 1330,
+            "prenom": "Anthony"
+          },
+          {
+            "lettre": "D",
+            "licence": "869713",
+            "nom": "NORMANDIN",
+            "points": 1017,
+            "prenom": "Helena"
+          },
+          {
+            "lettre": "E",
+            "licence": "4459157",
+            "nom": "CORREIA",
+            "points": 1136,
+            "prenom": "Paul"
+          },
+          {
+            "lettre": "F",
+            "licence": "4461391",
+            "nom": "JORAND",
+            "points": 1202,
+            "prenom": "Hippolyte"
+          }
+        ],
+        "nom": "REZE TT"
+      },
+      "equipe_x": {
+        "joueurs": [
+          {
+            "lettre": "X",
+            "licence": "447825",
+            "nom": "PINEAU",
+            "points": 1175,
+            "prenom": "Patrick"
+          },
+          {
+            "lettre": "Y",
+            "licence": "4456505",
+            "nom": "BRULEZ",
+            "points": 1055,
+            "prenom": "Anthony"
+          },
+          {
+            "lettre": "Z",
+            "licence": "4435082",
+            "nom": "GERBAUD",
+            "points": 1292,
+            "prenom": "Pierre"
+          },
+          {
+            "lettre": "R",
+            "licence": "4452951",
+            "nom": "HAURAY",
+            "points": 1006,
+            "prenom": "Fabien"
+          },
+          {
+            "lettre": "S",
+            "licence": "4457724",
+            "nom": "GOURMELIN",
+            "points": 883,
+            "prenom": "Hugo"
+          },
+          {
+            "lettre": "T",
+            "licence": "4922571",
+            "nom": "MARTINEAU",
+            "points": 923,
+            "prenom": "Alexandre"
+          }
+        ],
+        "nom": "ST HERBLAIN T.T"
+      }
+    },
+    "expected_matches": 20,
+    "poule": "PR Poule 5",
+    "rencontres": [
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "GALLARD",
+          "prenom": "Samuel"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "PINEAU",
+          "prenom": "Patrick"
+        },
+        "numero": 1,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 10,
+            "equipe_x": 12,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "D",
+          "nom": "NORMANDIN",
+          "prenom": "Helena"
+        },
+        "joueur_x": {
+          "lettre": "R",
+          "nom": "HAURAY",
+          "prenom": "Fabien"
+        },
+        "numero": 2,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 13,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "HY",
+          "prenom": "Mateo"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "BRULEZ",
+          "prenom": "Anthony"
+        },
+        "numero": 3,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 10,
+            "equipe_x": 12,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 3,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "E",
+          "nom": "CORREIA",
+          "prenom": "Paul"
+        },
+        "joueur_x": {
+          "lettre": "S",
+          "nom": "GOURMELIN",
+          "prenom": "Hugo"
+        },
+        "numero": 4,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 13,
+            "equipe_x": 11,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 12,
+            "equipe_x": 10,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "GABORIEAU",
+          "prenom": "Anthony"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "GERBAUD",
+          "prenom": "Pierre"
+        },
+        "numero": 5,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "F",
+          "nom": "JORAND",
+          "prenom": "Hippolyte"
+        },
+        "joueur_x": {
+          "lettre": "T",
+          "nom": "MARTINEAU",
+          "prenom": "Alexandre"
+        },
+        "numero": 6,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 14,
+            "equipe_x": 16,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 12,
+            "equipe_x": 10,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 12,
+            "equipe_x": 10,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 12,
+            "equipe_x": 10,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "HY",
+          "prenom": "Mateo"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "PINEAU",
+          "prenom": "Patrick"
+        },
+        "numero": 7,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 10,
+            "equipe_x": 12,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "joueur2": {
+            "nom": "CORREIA",
+            "prenom": "Paul"
+          },
+          "lettre": "D/E",
+          "nom": "NORMANDIN",
+          "prenom": "Helena"
+        },
+        "joueur_x": {
+          "joueur2": {
+            "nom": "HAURAY",
+            "prenom": "Fabien"
+          },
+          "lettre": "S/R",
+          "nom": "GOURMELIN",
+          "prenom": "Hugo"
+        },
+        "numero": 8,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 4,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 5,
+            "gagnant": "A"
+          }
+        ],
+        "type": "double",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "GALLARD",
+          "prenom": "Samuel"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "GERBAUD",
+          "prenom": "Pierre"
+        },
+        "numero": 9,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "E",
+          "nom": "CORREIA",
+          "prenom": "Paul"
+        },
+        "joueur_x": {
+          "lettre": "R",
+          "nom": "HAURAY",
+          "prenom": "Fabien"
+        },
+        "numero": 10,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 2,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "GABORIEAU",
+          "prenom": "Anthony"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "BRULEZ",
+          "prenom": "Anthony"
+        },
+        "numero": 11,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 4,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "D",
+          "nom": "NORMANDIN",
+          "prenom": "Helena"
+        },
+        "joueur_x": {
+          "lettre": "T",
+          "nom": "MARTINEAU",
+          "prenom": "Alexandre"
+        },
+        "numero": 12,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "joueur2": {
+            "nom": "GABORIEAU",
+            "prenom": "Anthony"
+          },
+          "lettre": "A/C",
+          "nom": "GALLARD",
+          "prenom": "Samuel"
+        },
+        "joueur_x": {
+          "joueur2": {
+            "nom": "GERBAUD",
+            "prenom": "Pierre"
+          },
+          "lettre": "X/Z",
+          "nom": "PINEAU",
+          "prenom": "Patrick"
+        },
+        "numero": 13,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 10,
+            "equipe_x": 12,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 4,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "double",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "F",
+          "nom": "JORAND",
+          "prenom": "Hippolyte"
+        },
+        "joueur_x": {
+          "lettre": "S",
+          "nom": "GOURMELIN",
+          "prenom": "Hugo"
+        },
+        "numero": 14,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 10,
+            "equipe_x": 12,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "HY",
+          "prenom": "Mateo"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "GERBAUD",
+          "prenom": "Pierre"
+        },
+        "numero": 15,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "E",
+          "nom": "CORREIA",
+          "prenom": "Paul"
+        },
+        "joueur_x": {
+          "lettre": "T",
+          "nom": "MARTINEAU",
+          "prenom": "Alexandre"
+        },
+        "numero": 16,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "GABORIEAU",
+          "prenom": "Anthony"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "PINEAU",
+          "prenom": "Patrick"
+        },
+        "numero": 17,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "F",
+          "nom": "JORAND",
+          "prenom": "Hippolyte"
+        },
+        "joueur_x": {
+          "lettre": "R",
+          "nom": "HAURAY",
+          "prenom": "Fabien"
+        },
+        "numero": 18,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 12,
+            "equipe_x": 14,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "GALLARD",
+          "prenom": "Samuel"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "BRULEZ",
+          "prenom": "Anthony"
+        },
+        "numero": 19,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 2,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 4,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 2,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "D",
+          "nom": "NORMANDIN",
+          "prenom": "Helena"
+        },
+        "joueur_x": {
+          "lettre": "S",
+          "nom": "GOURMELIN",
+          "prenom": "Hugo"
+        },
+        "numero": 20,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 12,
+            "equipe_x": 10,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      }
+    ],
+    "resultat_global": {
+      "equipe_a": 11,
+      "equipe_x": 9,
+      "vainqueur": "A"
+    }
+  },
+  {
+    "division": "D44 D1 SENIORS Mixte",
+    "equipe_ttsh": "TTSH06",
+    "equipes": {
+      "equipe_a": {
+        "joueurs": [
+          {
+            "lettre": "A",
+            "licence": "4447355",
+            "nom": "BRETON",
+            "points": 943,
+            "prenom": "Luan"
+          },
+          {
+            "lettre": "B",
+            "licence": "4428853",
+            "nom": "PINEAU",
+            "points": 1006,
+            "prenom": "Ludovic"
+          },
+          {
+            "lettre": "C",
+            "licence": "4436333",
+            "nom": "DINCKEL",
+            "points": 971,
+            "prenom": "Kevin"
+          },
+          {
+            "lettre": "D",
+            "licence": "4457726",
+            "nom": "LEMETTE",
+            "points": 822,
+            "prenom": "Quentin"
+          },
+          {
+            "lettre": "E",
+            "licence": "442422",
+            "nom": "CERCIER",
+            "points": 687,
+            "prenom": "Regis"
+          },
+          {
+            "lettre": "F",
+            "licence": "4474849",
+            "nom": "BEILVERT",
+            "points": 574,
+            "prenom": "Mathéo"
+          }
+        ],
+        "nom": "ST HERBLAIN T.T"
+      },
+      "equipe_x": {
+        "joueurs": [
+          {
+            "lettre": "X",
+            "licence": "4437575",
+            "nom": "BROSSARD",
+            "points": 1347,
+            "prenom": "Pierre-Loup"
+          },
+          {
+            "lettre": "Y",
+            "licence": "4435928",
+            "nom": "COLAS",
+            "points": 1111,
+            "prenom": "Dimitri"
+          },
+          {
+            "lettre": "Z",
+            "licence": "4439328",
+            "nom": "MARHADOUR",
+            "points": 1383,
+            "prenom": "Franck"
+          },
+          {
+            "lettre": "R",
+            "licence": "4470457",
+            "nom": "PHILIPPE",
+            "points": 1074,
+            "prenom": "Vincent"
+          },
+          {
+            "lettre": "S",
+            "licence": "4466362",
+            "nom": "COSSE",
+            "points": 966,
+            "prenom": "Alban"
+          },
+          {
+            "lettre": "T",
+            "licence": "7713047",
+            "nom": "CHAMPAGNE",
+            "points": 1273,
+            "prenom": "Elyette"
+          }
+        ],
+        "nom": "STE LUCE TT"
+      }
+    },
+    "expected_matches": 20,
+    "poule": "P1MD1 Poule 9",
+    "rencontres": [
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "BRETON",
+          "prenom": "Luan"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "BROSSARD",
+          "prenom": "Pierre-Loup"
+        },
+        "numero": 1,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "D",
+          "nom": "LEMETTE",
+          "prenom": "Quentin"
+        },
+        "joueur_x": {
+          "lettre": "R",
+          "nom": "PHILIPPE",
+          "prenom": "Vincent"
+        },
+        "numero": 2,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 2,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "PINEAU",
+          "prenom": "Ludovic"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "COLAS",
+          "prenom": "Dimitri"
+        },
+        "numero": 3,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 12,
+            "equipe_x": 14,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "E",
+          "nom": "CERCIER",
+          "prenom": "Regis"
+        },
+        "joueur_x": {
+          "lettre": "S",
+          "nom": "COSSE",
+          "prenom": "Alban"
+        },
+        "numero": 4,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "DINCKEL",
+          "prenom": "Kevin"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "MARHADOUR",
+          "prenom": "Franck"
+        },
+        "numero": 5,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "F",
+          "nom": "BEILVERT",
+          "prenom": "Mathéo"
+        },
+        "joueur_x": {
+          "lettre": "T",
+          "nom": "CHAMPAGNE",
+          "prenom": "Elyette"
+        },
+        "numero": 6,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 1,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 1,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "PINEAU",
+          "prenom": "Ludovic"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "BROSSARD",
+          "prenom": "Pierre-Loup"
+        },
+        "numero": 7,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 2,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "joueur2": {
+            "nom": "BEILVERT",
+            "prenom": "Mathéo"
+          },
+          "lettre": "D/F",
+          "nom": "LEMETTE",
+          "prenom": "Quentin"
+        },
+        "joueur_x": {
+          "joueur2": {
+            "nom": "CHAMPAGNE",
+            "prenom": "Elyette"
+          },
+          "lettre": "S/T",
+          "nom": "COSSE",
+          "prenom": "Alban"
+        },
+        "numero": 8,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 13,
+            "equipe_x": 15,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 12,
+            "equipe_x": 10,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "double",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "BRETON",
+          "prenom": "Luan"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "MARHADOUR",
+          "prenom": "Franck"
+        },
+        "numero": 9,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "E",
+          "nom": "CERCIER",
+          "prenom": "Regis"
+        },
+        "joueur_x": {
+          "lettre": "R",
+          "nom": "PHILIPPE",
+          "prenom": "Vincent"
+        },
+        "numero": 10,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "DINCKEL",
+          "prenom": "Kevin"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "COLAS",
+          "prenom": "Dimitri"
+        },
+        "numero": 11,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 2,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 16,
+            "equipe_x": 18,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "D",
+          "nom": "LEMETTE",
+          "prenom": "Quentin"
+        },
+        "joueur_x": {
+          "lettre": "T",
+          "nom": "CHAMPAGNE",
+          "prenom": "Elyette"
+        },
+        "numero": 12,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 5,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "joueur2": {
+            "nom": "DINCKEL",
+            "prenom": "Kevin"
+          },
+          "lettre": "B/C",
+          "nom": "PINEAU",
+          "prenom": "Ludovic"
+        },
+        "joueur_x": {
+          "joueur2": {
+            "nom": "BROSSARD",
+            "prenom": "Pierre-Loup"
+          },
+          "lettre": "Y/X",
+          "nom": "COLAS",
+          "prenom": "Dimitri"
+        },
+        "numero": 13,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 2,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 10,
+            "equipe_x": 12,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 2,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "double",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "F",
+          "nom": "BEILVERT",
+          "prenom": "Mathéo"
+        },
+        "joueur_x": {
+          "lettre": "S",
+          "nom": "COSSE",
+          "prenom": "Alban"
+        },
+        "numero": 14,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 4,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "PINEAU",
+          "prenom": "Ludovic"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "MARHADOUR",
+          "prenom": "Franck"
+        },
+        "numero": 15,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 3,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "E",
+          "nom": "CERCIER",
+          "prenom": "Regis"
+        },
+        "joueur_x": {
+          "lettre": "T",
+          "nom": "CHAMPAGNE",
+          "prenom": "Elyette"
+        },
+        "numero": 16,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "DINCKEL",
+          "prenom": "Kevin"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "BROSSARD",
+          "prenom": "Pierre-Loup"
+        },
+        "numero": 17,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 3,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "F",
+          "nom": "BEILVERT",
+          "prenom": "Mathéo"
+        },
+        "joueur_x": {
+          "lettre": "R",
+          "nom": "PHILIPPE",
+          "prenom": "Vincent"
+        },
+        "numero": 18,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 1,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "BRETON",
+          "prenom": "Luan"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "COLAS",
+          "prenom": "Dimitri"
+        },
+        "numero": 19,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 16,
+            "equipe_x": 14,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 15,
+            "equipe_x": 17,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 3,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "D",
+          "nom": "LEMETTE",
+          "prenom": "Quentin"
+        },
+        "joueur_x": {
+          "lettre": "S",
+          "nom": "COSSE",
+          "prenom": "Alban"
+        },
+        "numero": 20,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 4,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 13,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      }
+    ],
+    "resultat_global": {
+      "equipe_a": 3,
+      "equipe_x": 17,
+      "vainqueur": "X"
+    }
+  },
+  {
+    "division": "D44 D2 SENIORS Mixte",
+    "equipe_ttsh": "TTSH07",
+    "equipes": {
+      "equipe_a": {
+        "joueurs": [
+          {
+            "lettre": "A",
+            "licence": "4448373",
+            "nom": "JAMOIS",
+            "points": 812,
+            "prenom": "Lucas"
+          },
+          {
+            "lettre": "B",
+            "licence": "4439167",
+            "nom": "LOC",
+            "points": 832,
+            "prenom": "Francis"
+          },
+          {
+            "lettre": "C",
+            "licence": "4461781",
+            "nom": "POULAIN",
+            "points": 931,
+            "prenom": "Gaëtan"
+          },
+          {
+            "lettre": "D",
+            "licence": "4462387",
+            "nom": "SIVAUJON",
+            "points": 585,
+            "prenom": "Eden"
+          },
+          {
+            "lettre": "E",
+            "licence": "4447040",
+            "nom": "LOC",
+            "points": 552,
+            "prenom": "Florine"
+          },
+          {
+            "lettre": "F",
+            "licence": "7212304",
+            "nom": "CHAUVELIER",
+            "points": 730,
+            "prenom": "Baptiste"
+          }
+        ],
+        "nom": "ST HERBLAIN T.T"
+      },
+      "equipe_x": {
+        "joueurs": [
+          {
+            "lettre": "X",
+            "licence": "4417351",
+            "nom": "COLAS",
+            "points": 863,
+            "prenom": "Jean-Luc"
+          },
+          {
+            "lettre": "Y",
+            "licence": "4461384",
+            "nom": "LE GAL",
+            "points": 901,
+            "prenom": "Michael"
+          },
+          {
+            "lettre": "Z",
+            "licence": "4415194",
+            "nom": "CHAIGNE",
+            "points": 968,
+            "prenom": "Laurent"
+          },
+          {
+            "lettre": "R",
+            "licence": "4461751",
+            "nom": "PHILIPPE",
+            "points": 746,
+            "prenom": "Julian"
+          },
+          {
+            "lettre": "S",
+            "licence": "4441873",
+            "nom": "MORIN",
+            "points": 810,
+            "prenom": "Ludovic"
+          },
+          {
+            "lettre": "T",
+            "licence": "4458835",
+            "nom": "RACINEUX",
+            "points": 789,
+            "prenom": "Christophe"
+          }
+        ],
+        "nom": "STE LUCE TT"
+      }
+    },
+    "expected_matches": 20,
+    "poule": "P1MD2 Poule 9",
+    "rencontres": [
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "JAMOIS",
+          "prenom": "Lucas"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "COLAS",
+          "prenom": "Jean-Luc"
+        },
+        "numero": 1,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 15,
+            "equipe_x": 13,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 4,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "D",
+          "nom": "SIVAUJON",
+          "prenom": "Eden"
+        },
+        "joueur_x": {
+          "lettre": "R",
+          "nom": "PHILIPPE",
+          "prenom": "Julian"
+        },
+        "numero": 2,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "LOC",
+          "prenom": "Francis"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "LE GAL",
+          "prenom": "Michael"
+        },
+        "numero": 3,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 12,
+            "equipe_x": 10,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 13,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "E",
+          "nom": "LOC",
+          "prenom": "Florine"
+        },
+        "joueur_x": {
+          "lettre": "S",
+          "nom": "MORIN",
+          "prenom": "Ludovic"
+        },
+        "numero": 4,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 16,
+            "equipe_x": 14,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 1,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "POULAIN",
+          "prenom": "Gaëtan"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "CHAIGNE",
+          "prenom": "Laurent"
+        },
+        "numero": 5,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 4,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 14,
+            "equipe_x": 12,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "F",
+          "nom": "CHAUVELIER",
+          "prenom": "Baptiste"
+        },
+        "joueur_x": {
+          "lettre": "T",
+          "nom": "RACINEUX",
+          "prenom": "Christophe"
+        },
+        "numero": 6,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 2,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 10,
+            "equipe_x": 12,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "LOC",
+          "prenom": "Francis"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "COLAS",
+          "prenom": "Jean-Luc"
+        },
+        "numero": 7,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 4,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "joueur2": {
+            "nom": "CHAUVELIER",
+            "prenom": "Baptiste"
+          },
+          "lettre": "E/F",
+          "nom": "LOC",
+          "prenom": "Florine"
+        },
+        "joueur_x": {
+          "joueur2": {
+            "nom": "MORIN",
+            "prenom": "Ludovic"
+          },
+          "lettre": "R/S",
+          "nom": "PHILIPPE",
+          "prenom": "Julian"
+        },
+        "numero": 8,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "double",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "JAMOIS",
+          "prenom": "Lucas"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "CHAIGNE",
+          "prenom": "Laurent"
+        },
+        "numero": 9,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "E",
+          "nom": "LOC",
+          "prenom": "Florine"
+        },
+        "joueur_x": {
+          "lettre": "R",
+          "nom": "PHILIPPE",
+          "prenom": "Julian"
+        },
+        "numero": 10,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 14,
+            "equipe_x": 12,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "POULAIN",
+          "prenom": "Gaëtan"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "LE GAL",
+          "prenom": "Michael"
+        },
+        "numero": 11,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 10,
+            "equipe_x": 12,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 5,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "D",
+          "nom": "SIVAUJON",
+          "prenom": "Eden"
+        },
+        "joueur_x": {
+          "lettre": "T",
+          "nom": "RACINEUX",
+          "prenom": "Christophe"
+        },
+        "numero": 12,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 3,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "joueur2": {
+            "nom": "POULAIN",
+            "prenom": "Gaëtan"
+          },
+          "lettre": "A/C",
+          "nom": "JAMOIS",
+          "prenom": "Lucas"
+        },
+        "joueur_x": {
+          "joueur2": {
+            "nom": "CHAIGNE",
+            "prenom": "Laurent"
+          },
+          "lettre": "Y/Z",
+          "nom": "LE GAL",
+          "prenom": "Michael"
+        },
+        "numero": 13,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          }
+        ],
+        "type": "double",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "F",
+          "nom": "CHAUVELIER",
+          "prenom": "Baptiste"
+        },
+        "joueur_x": {
+          "lettre": "S",
+          "nom": "MORIN",
+          "prenom": "Ludovic"
+        },
+        "numero": 14,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 13,
+            "equipe_x": 11,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 2,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "LOC",
+          "prenom": "Francis"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "CHAIGNE",
+          "prenom": "Laurent"
+        },
+        "numero": 15,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 12,
+            "equipe_x": 14,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "E",
+          "nom": "LOC",
+          "prenom": "Florine"
+        },
+        "joueur_x": {
+          "lettre": "T",
+          "nom": "RACINEUX",
+          "prenom": "Christophe"
+        },
+        "numero": 16,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 4,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "POULAIN",
+          "prenom": "Gaëtan"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "COLAS",
+          "prenom": "Jean-Luc"
+        },
+        "numero": 17,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 2,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 14,
+            "equipe_x": 12,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "F",
+          "nom": "CHAUVELIER",
+          "prenom": "Baptiste"
+        },
+        "joueur_x": {
+          "lettre": "R",
+          "nom": "PHILIPPE",
+          "prenom": "Julian"
+        },
+        "numero": 18,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "JAMOIS",
+          "prenom": "Lucas"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "LE GAL",
+          "prenom": "Michael"
+        },
+        "numero": 19,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 13,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "D",
+          "nom": "SIVAUJON",
+          "prenom": "Eden"
+        },
+        "joueur_x": {
+          "lettre": "S",
+          "nom": "MORIN",
+          "prenom": "Ludovic"
+        },
+        "numero": 20,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 10,
+            "equipe_x": 12,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      }
+    ],
+    "resultat_global": {
+      "equipe_a": 8,
+      "equipe_x": 12,
+      "vainqueur": "X"
+    }
+  },
+  {
+    "division": "D44 D2 SENIORS Mixte",
+    "equipe_ttsh": "TTSH08",
+    "equipes": {
+      "equipe_a": {
+        "joueurs": [
+          {
+            "lettre": "A",
+            "licence": "7520591",
+            "nom": "HARDY",
+            "points": 917,
+            "prenom": "Xavier"
+          },
+          {
+            "lettre": "B",
+            "licence": "4460660",
+            "nom": "LACROIX",
+            "points": 840,
+            "prenom": "Jules"
+          },
+          {
+            "lettre": "C",
+            "licence": "4511728",
+            "nom": "TISSIER",
+            "points": 1036,
+            "prenom": "Florent"
+          },
+          {
+            "lettre": "D",
+            "licence": "4438808",
+            "nom": "PINEAU",
+            "points": 748,
+            "prenom": "Guillaume"
+          },
+          {
+            "lettre": "E",
+            "licence": "4431486",
+            "nom": "BERTAUD",
+            "points": 729,
+            "prenom": "Samuel"
+          },
+          {
+            "lettre": "F",
+            "licence": "8520301",
+            "nom": "PRAUD",
+            "points": 766,
+            "prenom": "Caroline"
+          }
+        ],
+        "nom": "REZE TT"
+      },
+      "equipe_x": {
+        "joueurs": [
+          {
+            "lettre": "X",
+            "licence": "4427129",
+            "nom": "DURAND",
+            "points": 842,
+            "prenom": "Jerome"
+          },
+          {
+            "lettre": "Y",
+            "licence": "4424934",
+            "nom": "JOUAN",
+            "points": 913,
+            "prenom": "Kevin"
+          },
+          {
+            "lettre": "Z",
+            "licence": "4454376",
+            "nom": "PHILIPPEAU",
+            "points": 755,
+            "prenom": "Antoine"
+          },
+          {
+            "lettre": "R",
+            "licence": "4461742",
+            "nom": "CANAVATE",
+            "points": 783,
+            "prenom": "Jean-Philippe"
+          },
+          {
+            "lettre": "S",
+            "licence": "5615323",
+            "nom": "GUYADER",
+            "points": 809,
+            "prenom": "Vincent"
+          },
+          {
+            "lettre": "T",
+            "licence": "3530174",
+            "nom": "LEFEUVRE",
+            "points": 500,
+            "prenom": "Aurelien"
+          }
+        ],
+        "nom": "ST HERBLAIN T.T"
+      }
+    },
+    "expected_matches": 20,
+    "poule": "P1MD2 Poule 10",
+    "rencontres": [
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "HARDY",
+          "prenom": "Xavier"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "DURAND",
+          "prenom": "Jerome"
+        },
+        "numero": 1,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "D",
+          "nom": "PINEAU",
+          "prenom": "Guillaume"
+        },
+        "joueur_x": {
+          "lettre": "R",
+          "nom": "CANAVATE",
+          "prenom": "Jean-Philippe"
+        },
+        "numero": 2,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "LACROIX",
+          "prenom": "Jules"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "JOUAN",
+          "prenom": "Kevin"
+        },
+        "numero": 3,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 5,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 3,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "E",
+          "nom": "BERTAUD",
+          "prenom": "Samuel"
+        },
+        "joueur_x": {
+          "lettre": "S",
+          "nom": "GUYADER",
+          "prenom": "Vincent"
+        },
+        "numero": 4,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 13,
+            "equipe_x": 15,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "TISSIER",
+          "prenom": "Florent"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "PHILIPPEAU",
+          "prenom": "Antoine"
+        },
+        "numero": 5,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 4,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 4,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "F",
+          "nom": "PRAUD",
+          "prenom": "Caroline"
+        },
+        "joueur_x": {
+          "lettre": "T",
+          "nom": "LEFEUVRE",
+          "prenom": "Aurelien"
+        },
+        "numero": 6,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 4,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 10,
+            "equipe_x": 12,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "LACROIX",
+          "prenom": "Jules"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "DURAND",
+          "prenom": "Jerome"
+        },
+        "numero": 7,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 17,
+            "equipe_x": 15,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "joueur2": {
+            "nom": "PINEAU",
+            "prenom": "Guillaume"
+          },
+          "lettre": "F/D",
+          "nom": "PRAUD",
+          "prenom": "Caroline"
+        },
+        "joueur_x": {
+          "joueur2": {
+            "nom": "CANAVATE",
+            "prenom": "J."
+          },
+          "lettre": "S/R",
+          "nom": "GUYADER",
+          "prenom": "Vincent"
+        },
+        "numero": 8,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          }
+        ],
+        "type": "double",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "HARDY",
+          "prenom": "Xavier"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "PHILIPPEAU",
+          "prenom": "Antoine"
+        },
+        "numero": 9,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "E",
+          "nom": "BERTAUD",
+          "prenom": "Samuel"
+        },
+        "joueur_x": {
+          "lettre": "R",
+          "nom": "CANAVATE",
+          "prenom": "Jean-Philippe"
+        },
+        "numero": 10,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "TISSIER",
+          "prenom": "Florent"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "JOUAN",
+          "prenom": "Kevin"
+        },
+        "numero": 11,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 4,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "D",
+          "nom": "PINEAU",
+          "prenom": "Guillaume"
+        },
+        "joueur_x": {
+          "lettre": "T",
+          "nom": "LEFEUVRE",
+          "prenom": "Aurelien"
+        },
+        "numero": 12,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 3,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 5,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "joueur2": {
+            "nom": "TISSIER",
+            "prenom": "Florent"
+          },
+          "lettre": "A/C",
+          "nom": "HARDY",
+          "prenom": "Xavier"
+        },
+        "joueur_x": {
+          "joueur2": {
+            "nom": "DURAND",
+            "prenom": "Jerome"
+          },
+          "lettre": "Y/X",
+          "nom": "JOUAN",
+          "prenom": "Kevin"
+        },
+        "numero": 13,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          }
+        ],
+        "type": "double",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "F",
+          "nom": "PRAUD",
+          "prenom": "Caroline"
+        },
+        "joueur_x": {
+          "lettre": "S",
+          "nom": "GUYADER",
+          "prenom": "Vincent"
+        },
+        "numero": 14,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 3,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 10,
+            "equipe_x": 12,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "LACROIX",
+          "prenom": "Jules"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "PHILIPPEAU",
+          "prenom": "Antoine"
+        },
+        "numero": 15,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 3,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "E",
+          "nom": "BERTAUD",
+          "prenom": "Samuel"
+        },
+        "joueur_x": {
+          "lettre": "T",
+          "nom": "LEFEUVRE",
+          "prenom": "Aurelien"
+        },
+        "numero": 16,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 15,
+            "equipe_x": 13,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "TISSIER",
+          "prenom": "Florent"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "DURAND",
+          "prenom": "Jerome"
+        },
+        "numero": 17,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 10,
+            "equipe_x": 12,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 0,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 13,
+            "equipe_x": 11,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "F",
+          "nom": "PRAUD",
+          "prenom": "Caroline"
+        },
+        "joueur_x": {
+          "lettre": "R",
+          "nom": "CANAVATE",
+          "prenom": "Jean-Philippe"
+        },
+        "numero": 18,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 13,
+            "equipe_x": 11,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "HARDY",
+          "prenom": "Xavier"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "JOUAN",
+          "prenom": "Kevin"
+        },
+        "numero": 19,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 4,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 10,
+            "equipe_x": 12,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "D",
+          "nom": "PINEAU",
+          "prenom": "Guillaume"
+        },
+        "joueur_x": {
+          "lettre": "S",
+          "nom": "GUYADER",
+          "prenom": "Vincent"
+        },
+        "numero": 20,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 13,
+            "equipe_x": 15,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 2,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      }
+    ],
+    "resultat_global": {
+      "equipe_a": 9,
+      "equipe_x": 11,
+      "vainqueur": "X"
+    }
+  },
+  {
+    "division": "D44 D3 SENIORS Mixte",
+    "equipe_ttsh": "TTSH09",
+    "equipes": {
+      "equipe_a": {
+        "joueurs": [
+          {
+            "lettre": "A",
+            "licence": "4466452",
+            "nom": "HALGAND",
+            "points": 550,
+            "prenom": "Lucien"
+          },
+          {
+            "lettre": "B",
+            "licence": "4456683",
+            "nom": "LEFEBVRE",
+            "points": 626,
+            "prenom": "Benoit"
+          },
+          {
+            "lettre": "C",
+            "licence": "4463409",
+            "nom": "LE CHENADEC",
+            "points": 639,
+            "prenom": "Benoit"
+          },
+          {
+            "lettre": "D",
+            "licence": "4465058",
+            "nom": "TURPIN",
+            "points": 605,
+            "prenom": "Axel"
+          },
+          {
+            "lettre": "E",
+            "licence": "4471329",
+            "nom": "LARUE",
+            "points": 553,
+            "prenom": "Valentin"
+          },
+          {
+            "lettre": "F",
+            "licence": "4470741",
+            "nom": "HELBERT",
+            "points": 500,
+            "prenom": "Samuel"
+          }
+        ],
+        "nom": "BRIERE"
+      },
+      "equipe_x": {
+        "joueurs": [
+          {
+            "lettre": "X",
+            "licence": "4470316",
+            "nom": "DURAND",
+            "points": 587,
+            "prenom": "Simon"
+          },
+          {
+            "lettre": "Y",
+            "licence": "4466478",
+            "nom": "GAVROY",
+            "points": 630,
+            "prenom": "Robin"
+          },
+          {
+            "lettre": "Z",
+            "licence": "7874242",
+            "nom": "PELLIZZARI",
+            "points": 696,
+            "prenom": "Alban"
+          },
+          {
+            "lettre": "R",
+            "licence": "4466833",
+            "nom": "QUEMERE",
+            "points": 572,
+            "prenom": "Mikaël"
+          },
+          {
+            "lettre": "S",
+            "licence": "4458540",
+            "nom": "GATTEAU",
+            "points": 527,
+            "prenom": "Guillaume"
+          },
+          {
+            "lettre": "T",
+            "licence": "4454373",
+            "nom": "PENEAU",
+            "points": 611,
+            "prenom": "Yvan"
+          }
+        ],
+        "nom": "ST HERBLAIN T.T"
+      }
+    },
+    "expected_matches": 20,
+    "poule": "P1MD3 Poule 3",
+    "rencontres": [
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "HALGAND",
+          "prenom": "Lucien"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "DURAND",
+          "prenom": "Simon"
+        },
+        "numero": 1,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 13,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "D",
+          "nom": "TURPIN",
+          "prenom": "Axel"
+        },
+        "joueur_x": {
+          "lettre": "R",
+          "nom": "QUEMERE",
+          "prenom": "Mikaël"
+        },
+        "numero": 2,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "LEFEBVRE",
+          "prenom": "Benoit"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "GAVROY",
+          "prenom": "Robin"
+        },
+        "numero": 3,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 12,
+            "equipe_x": 10,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "E",
+          "nom": "LARUE",
+          "prenom": "Valentin"
+        },
+        "joueur_x": {
+          "lettre": "S",
+          "nom": "GATTEAU",
+          "prenom": "Guillaume"
+        },
+        "numero": 4,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "LE CHENADEC",
+          "prenom": "Benoit"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "PELLIZZARI",
+          "prenom": "Alban"
+        },
+        "numero": 5,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 3,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "F",
+          "nom": "HELBERT",
+          "prenom": "Samuel"
+        },
+        "joueur_x": {
+          "lettre": "T",
+          "nom": "PENEAU",
+          "prenom": "Yvan"
+        },
+        "numero": 6,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 2,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "LEFEBVRE",
+          "prenom": "Benoit"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "DURAND",
+          "prenom": "Simon"
+        },
+        "numero": 7,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 12,
+            "equipe_x": 10,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 12,
+            "equipe_x": 10,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "joueur2": {
+            "nom": "HELBERT",
+            "prenom": "Samuel"
+          },
+          "lettre": "E/F",
+          "nom": "LARUE",
+          "prenom": "Valentin"
+        },
+        "joueur_x": {
+          "joueur2": {
+            "nom": "GATTEAU",
+            "prenom": "Guillaume"
+          },
+          "lettre": "R/S",
+          "nom": "QUEMERE",
+          "prenom": "Mikaël"
+        },
+        "numero": 8,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 3,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 10,
+            "equipe_x": 12,
+            "gagnant": "X"
+          }
+        ],
+        "type": "double",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "HALGAND",
+          "prenom": "Lucien"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "PELLIZZARI",
+          "prenom": "Alban"
+        },
+        "numero": 9,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 12,
+            "equipe_x": 10,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "E",
+          "nom": "LARUE",
+          "prenom": "Valentin"
+        },
+        "joueur_x": {
+          "lettre": "R",
+          "nom": "QUEMERE",
+          "prenom": "Mikaël"
+        },
+        "numero": 10,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 2,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 1,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 3,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "LE CHENADEC",
+          "prenom": "Benoit"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "GAVROY",
+          "prenom": "Robin"
+        },
+        "numero": 11,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 2,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 12,
+            "equipe_x": 10,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "D",
+          "nom": "TURPIN",
+          "prenom": "Axel"
+        },
+        "joueur_x": {
+          "lettre": "T",
+          "nom": "PENEAU",
+          "prenom": "Yvan"
+        },
+        "numero": 12,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 5,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "joueur2": {
+            "nom": "LE CHENADEC",
+            "prenom": "Benoit"
+          },
+          "lettre": "B/C",
+          "nom": "LEFEBVRE",
+          "prenom": "Benoit"
+        },
+        "joueur_x": {
+          "joueur2": {
+            "nom": "DURAND",
+            "prenom": "Simon"
+          },
+          "lettre": "Y/X",
+          "nom": "GAVROY",
+          "prenom": "Robin"
+        },
+        "numero": 13,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 3,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "double",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "F",
+          "nom": "HELBERT",
+          "prenom": "Samuel"
+        },
+        "joueur_x": {
+          "lettre": "S",
+          "nom": "GATTEAU",
+          "prenom": "Guillaume"
+        },
+        "numero": 14,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 10,
+            "equipe_x": 12,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 16,
+            "equipe_x": 14,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "B",
+          "nom": "LEFEBVRE",
+          "prenom": "Benoit"
+        },
+        "joueur_x": {
+          "lettre": "Z",
+          "nom": "PELLIZZARI",
+          "prenom": "Alban"
+        },
+        "numero": 15,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "E",
+          "nom": "LARUE",
+          "prenom": "Valentin"
+        },
+        "joueur_x": {
+          "lettre": "T",
+          "nom": "PENEAU",
+          "prenom": "Yvan"
+        },
+        "numero": 16,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 12,
+            "equipe_x": 14,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 6,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "C",
+          "nom": "LE CHENADEC",
+          "prenom": "Benoit"
+        },
+        "joueur_x": {
+          "lettre": "X",
+          "nom": "DURAND",
+          "prenom": "Simon"
+        },
+        "numero": 17,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 7,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 9,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      },
+      {
+        "joueur_a": {
+          "lettre": "F",
+          "nom": "HELBERT",
+          "prenom": "Samuel"
+        },
+        "joueur_x": {
+          "lettre": "R",
+          "nom": "QUEMERE",
+          "prenom": "Mikaël"
+        },
+        "numero": 18,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 4,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 8,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 8,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "A",
+          "nom": "HALGAND",
+          "prenom": "Lucien"
+        },
+        "joueur_x": {
+          "lettre": "Y",
+          "nom": "GAVROY",
+          "prenom": "Robin"
+        },
+        "numero": 19,
+        "score_match": "0-1",
+        "sets": [
+          {
+            "equipe_a": 7,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 13,
+            "equipe_x": 11,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 9,
+            "equipe_x": 11,
+            "gagnant": "X"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "X"
+      },
+      {
+        "joueur_a": {
+          "lettre": "D",
+          "nom": "TURPIN",
+          "prenom": "Axel"
+        },
+        "joueur_x": {
+          "lettre": "S",
+          "nom": "GATTEAU",
+          "prenom": "Guillaume"
+        },
+        "numero": 20,
+        "score_match": "1-0",
+        "sets": [
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 5,
+            "equipe_x": 11,
+            "gagnant": "X"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 6,
+            "gagnant": "A"
+          },
+          {
+            "equipe_a": 11,
+            "equipe_x": 4,
+            "gagnant": "A"
+          }
+        ],
+        "type": "simple",
+        "vainqueur": "A"
+      }
+    ],
+    "resultat_global": {
+      "equipe_a": 8,
+      "equipe_x": 12,
+      "vainqueur": "X"
+    }
+  }
+]

@@ -565,6 +565,16 @@ header p {
     font-size: 1.3em;
 }
 
+.team-ranking-total {
+    display: inline-block;
+    background: #e0e7ff;
+    color: #3730a3;
+    border-radius: 20px;
+    padding: 4px 10px;
+    font-size: 0.75em;
+    margin-inline-start: 4px;
+}
+
 .player-list {
     list-style: none;
 }

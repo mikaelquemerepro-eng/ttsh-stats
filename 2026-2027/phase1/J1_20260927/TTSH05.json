@@ -279,6 +279,24 @@
       "vainqueur": "X"
     },
     {
+      "forfait": "X",
+      "joueur_a": {
+        "lettre": "F",
+        "nom": "DE FREMICOURT",
+        "prenom": "Geoffroy"
+      },
+      "joueur_x": {
+        "lettre": "T",
+        "nom": "Absent",
+        "prenom": ""
+      },
+      "numero": 6,
+      "score_match": "1-0",
+      "sets": [],
+      "type": "simple",
+      "vainqueur": "A"
+    },
+    {
       "joueur_a": {
         "lettre": "B",
         "nom": "CREPEL",
@@ -472,6 +490,24 @@
       "vainqueur": "A"
     },
     {
+      "forfait": "X",
+      "joueur_a": {
+        "lettre": "D",
+        "nom": "MARTINEAU",
+        "prenom": "Alexandre"
+      },
+      "joueur_x": {
+        "lettre": "T",
+        "nom": "Absent",
+        "prenom": ""
+      },
+      "numero": 12,
+      "score_match": "1-0",
+      "sets": [],
+      "type": "simple",
+      "vainqueur": "A"
+    },
+    {
       "joueur_a": {
         "joueur2": {
           "nom": "CREPEL",
@@ -590,6 +626,24 @@
           "gagnant": "A"
         }
       ],
+      "type": "simple",
+      "vainqueur": "A"
+    },
+    {
+      "forfait": "X",
+      "joueur_a": {
+        "lettre": "E",
+        "nom": "FOUCHER",
+        "prenom": "Fabrice"
+      },
+      "joueur_x": {
+        "lettre": "T",
+        "nom": "Absent",
+        "prenom": ""
+      },
+      "numero": 16,
+      "score_match": "1-0",
+      "sets": [],
       "type": "simple",
       "vainqueur": "A"
     },
@@ -732,8 +786,8 @@
     }
   ],
   "resultat_global": {
-    "equipe_a": 12,
-    "equipe_x": 8,
+    "equipe_a": 15,
+    "equipe_x": 5,
     "vainqueur": "A"
   }
 }
